@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snaps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chonburi&family=Modak&family=Pridi:wght@200;400;500;600;700&family=Roboto+Flex:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/static/pretendard.css"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header_inner">
+        <a class="logo" href="#">
+          <img src="assets/icons/logo.svg" alt="Snaps" />
+        </a>
+
+        <div class="header_right">
+          <nav class="nav" aria-label="메인 메뉴">
+            <a class="nav_link" href="#">Disney</a>
+            <a class="nav_link" href="#">Photo Books</a>
+            <a class="nav_link" href="#">Photo Printing</a>
+            <a class="nav_link" href="#">Frame</a>
+          </nav>
+
+          <button type="button" class="icon_button search_icon"  aria-label="검색">
+            <img src="assets/icons/search_icon.svg" alt="" />
+          </button>
+          <button type="button" class="icon_button user_icon" aria-label="마이페이지">
+            <img src="assets/icons/user_icon.svg" alt="" />
+          </button>
+          <button type="button" class="icon_button cart_icon" aria-label="장바구니">
+            <img src="assets/icons/cart__icon.svg" alt="" />
+          </button>
+          <button type="button" class="icon_button menu_icon" aria-label="메뉴">
+            <img src="assets/icons/menu_icon.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="main_visual" id="main_visual">
+        <div class="swiper">
+          <ul class="swiper_wrapper">
+            <li class="swiper_slide acryl">
+              <img src="assets/images/acryl.png" alt="아크릴 굿즈 컬렉션" />
+              <h2 class="slide_heading">
+                <span class="brand">snaps</span>
+                <span class="headline sub_headline">Shiny Little</span>
+                <span class="headline main_headline">ACRYLIC</span>
+              </h2>
+            </li>
+            <li class="swiper_slide toystory">
+              <img src="assets/images/toystory.png" alt="토이스토리 5 굿즈 컬렉션" />
+              <div class="txt_area">
+                <ul class="tags">
+                  <li>#한정판</li>
+                  <li>#디즈니</li>
+                </ul>
+                <div class="info">
+                  <span class="badge">NEW</span>
+                  <h2 class="headline">토이스토리 5</h2>
+                  <p class="desc">Photo Book / Photo Ticket / Card / Photo card</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper_slide slide3">
+              <video muted loop playsinline>
+                <source src="assets/images/vid1.mp4" type="video/mp4" />
+              </video>
+            </li>
+          </ul>
+
+          <div class="autoplay_control">
+            <button type="button" class="control_button play_button" aria-label="재생">
+              <img src="assets/icons/start_icon.svg" alt="" />
+            </button>
+            <button type="button" class="control_button pause_button" aria-label="정지">
+              <img src="assets/icons/stop_icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="event" id="event">
+        <div class="swiper">
+          <ul class="swiper_wrapper">
+            <li class="swiper_slide slide1">
+              <div class="txt_area">
+                <div class="txt_left">
+                  <img class="gift_icon" src="assets/icons/gift_icon.svg" alt="" />
+                  <p class="event_text">
+                    <strong>7/7~7/13</strong> 슈퍼 세븐 워크! - 행운처럼 쏟아지는 7일간의 혜택
+                    <strong>굿즈 77% 할인</strong>
+                  </p>
+                </div>
+                <a class="txt_right" href="#">
+                  <span>자세히 보기</span>
+                  <svg class="arrow_right" viewBox="0 0 26 26" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M8.5 13L23.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                    <path d="M18 6L25 13L18 20" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="swiper_slide slide2">
+              <div class="txt_area">
+                <div class="txt_left">
+                  <img class="gift_icon" src="assets/icons/gift_icon.svg" alt="" />
+                  <p class="event_text">
+                    WELCOME EVENT - <strong>가입 즉시 5종 웰컴 쿠폰팩</strong>을 드립니다!
+                  </p>
+                </div>
+                <a class="txt_right" href="#">
+                  <span>자세히 보기</span>
+                  <svg class="arrow_right" viewBox="0 0 26 26" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M8.5 13L23.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                    <path d="M18 6L25 13L18 20" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="swiper_slide slide3">
+              <div class="txt_area">
+                <div class="txt_left">
+                  <img class="gift_icon" src="assets/icons/gift_icon.svg" alt="" />
+                  <p class="event_text">
+                    WELCOME EVENT - <strong>가입 즉시 5종 웰컴 쿠폰팩</strong>을 드립니다!
+                  </p>
+                </div>
+                <a class="txt_right" href="#">
+                  <span>자세히 보기</span>
+                  <svg class="arrow_right" viewBox="0 0 26 26" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M8.5 13L23.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                    <path d="M18 6L25 13L18 20" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="acrylic" id="acrylic">
+        <div class="top">
+          <h2 class="section_title">
+            <a href="#">
+              <span>acrylic</span>
+              <img src="assets/icons/arrow-right.svg" alt="" class="title_arrow" />
+            </a>
+          </h2>
+          <a class="cta_button acrylic_cta" href="#">
+            <span class="cta_button_pattern"></span>
+            <span class="cta_button_fill">shop now</span>
+          </a>
+        </div>
+
+        <ul class="product_list">
+          <li class="product_card">
+            <div class="product_image">
+              <img src="assets/images/acryl_img1.png" alt="아크릴 키링" />
+              <button type="button" class="wish_button" aria-label="찜하기" aria-pressed="false">
+                <svg class="wish_icon" width="50" height="49" viewBox="0 0 50 49" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect class="wish_icon_bg" x="0.5" y="0.5" width="49" height="48" rx="24" fill="#F5F1F1" stroke="#1A110E" />
+                  <path
+                    class="wish_icon_heart"
+                    d="M35.1494 16.8566C34.5629 16.268 33.8667 15.8011 33.1003 15.4825C32.334 15.164 31.5126 15 30.6831 15C29.8535 15 29.0321 15.164 28.2658 15.4825C27.4994 15.8011 26.8032 16.268 26.2167 16.8566L24.9997 18.0775L23.7826 16.8566C22.5981 15.6682 20.9915 15.0006 19.3163 15.0006C17.6411 15.0006 16.0346 15.6682 14.85 16.8566C13.6655 18.0449 13 19.6566 13 21.3372C13 23.0177 13.6655 24.6295 14.85 25.8178L16.0671 27.0387L24.9997 36L33.9323 27.0387L35.1494 25.8178C35.7361 25.2295 36.2015 24.531 36.519 23.7622C36.8366 22.9934 37 22.1694 37 21.3372C37 20.505 36.8366 19.681 36.519 18.9122C36.2015 18.1434 35.7361 17.4449 35.1494 16.8566Z"
+                    fill="none"
+                    stroke="#1A110E"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">아크릴 키링</h3>
+              <p class="product_price">￦2,990~</p>
+            </div>
+          </li>
+          <li class="product_card">
+            <div class="product_image">
+              <img src="assets/images/acryl_img2.png" alt="투명 컬러 아크릴 키링" />
+              <button type="button" class="wish_button" aria-label="찜하기" aria-pressed="false">
+                <svg class="wish_icon" width="50" height="49" viewBox="0 0 50 49" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect class="wish_icon_bg" x="0.5" y="0.5" width="49" height="48" rx="24" fill="#F5F1F1" stroke="#1A110E" />
+                  <path
+                    class="wish_icon_heart"
+                    d="M35.1494 16.8566C34.5629 16.268 33.8667 15.8011 33.1003 15.4825C32.334 15.164 31.5126 15 30.6831 15C29.8535 15 29.0321 15.164 28.2658 15.4825C27.4994 15.8011 26.8032 16.268 26.2167 16.8566L24.9997 18.0775L23.7826 16.8566C22.5981 15.6682 20.9915 15.0006 19.3163 15.0006C17.6411 15.0006 16.0346 15.6682 14.85 16.8566C13.6655 18.0449 13 19.6566 13 21.3372C13 23.0177 13.6655 24.6295 14.85 25.8178L16.0671 27.0387L24.9997 36L33.9323 27.0387L35.1494 25.8178C35.7361 25.2295 36.2015 24.531 36.519 23.7622C36.8366 22.9934 37 22.1694 37 21.3372C37 20.505 36.8366 19.681 36.519 18.9122C36.2015 18.1434 35.7361 17.4449 35.1494 16.8566Z"
+                    fill="none"
+                    stroke="#1A110E"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">투명 컬러 아크릴 키링</h3>
+              <p class="product_price">￦3,490~</p>
+            </div>
+          </li>
+          <li class="product_card">
+            <div class="product_image">
+              <img src="assets/images/acryl_img3.png" alt="투명 컬러 아크릴 키링" />
+              <button type="button" class="wish_button" aria-label="찜하기" aria-pressed="false">
+                <svg class="wish_icon" width="50" height="49" viewBox="0 0 50 49" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect class="wish_icon_bg" x="0.5" y="0.5" width="49" height="48" rx="24" fill="#F5F1F1" stroke="#1A110E" />
+                  <path
+                    class="wish_icon_heart"
+                    d="M35.1494 16.8566C34.5629 16.268 33.8667 15.8011 33.1003 15.4825C32.334 15.164 31.5126 15 30.6831 15C29.8535 15 29.0321 15.164 28.2658 15.4825C27.4994 15.8011 26.8032 16.268 26.2167 16.8566L24.9997 18.0775L23.7826 16.8566C22.5981 15.6682 20.9915 15.0006 19.3163 15.0006C17.6411 15.0006 16.0346 15.6682 14.85 16.8566C13.6655 18.0449 13 19.6566 13 21.3372C13 23.0177 13.6655 24.6295 14.85 25.8178L16.0671 27.0387L24.9997 36L33.9323 27.0387L35.1494 25.8178C35.7361 25.2295 36.2015 24.531 36.519 23.7622C36.8366 22.9934 37 22.1694 37 21.3372C37 20.505 36.8366 19.681 36.519 18.9122C36.2015 18.1434 35.7361 17.4449 35.1494 16.8566Z"
+                    fill="none"
+                    stroke="#1A110E"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">투명 컬러 아크릴 키링</h3>
+              <p class="product_price">￦3,490~</p>
+            </div>
+          </li>
+          <li class="product_card">
+            <div class="product_image">
+              <img src="assets/images/acryl_img4.png" alt="아크릴 스탠드 액자" />
+              <button type="button" class="wish_button" aria-label="찜하기" aria-pressed="false">
+                <svg class="wish_icon" width="50" height="49" viewBox="0 0 50 49" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect class="wish_icon_bg" x="0.5" y="0.5" width="49" height="48" rx="24" fill="#F5F1F1" stroke="#1A110E" />
+                  <path
+                    class="wish_icon_heart"
+                    d="M35.1494 16.8566C34.5629 16.268 33.8667 15.8011 33.1003 15.4825C32.334 15.164 31.5126 15 30.6831 15C29.8535 15 29.0321 15.164 28.2658 15.4825C27.4994 15.8011 26.8032 16.268 26.2167 16.8566L24.9997 18.0775L23.7826 16.8566C22.5981 15.6682 20.9915 15.0006 19.3163 15.0006C17.6411 15.0006 16.0346 15.6682 14.85 16.8566C13.6655 18.0449 13 19.6566 13 21.3372C13 23.0177 13.6655 24.6295 14.85 25.8178L16.0671 27.0387L24.9997 36L33.9323 27.0387L35.1494 25.8178C35.7361 25.2295 36.2015 24.531 36.519 23.7622C36.8366 22.9934 37 22.1694 37 21.3372C37 20.505 36.8366 19.681 36.519 18.9122C36.2015 18.1434 35.7361 17.4449 35.1494 16.8566Z"
+                    fill="none"
+                    stroke="#1A110E"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">아크릴 스탠드 액자</h3>
+              <p class="product_price">￦4,800~</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="insta" aria-hidden="true">
+          <div class="swiper">
+            <ul class="swiper_wrapper">
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+              <li class="swiper_slide insta_item">
+                <img src="assets/icons/star.svg" alt="" class="insta_star" />
+                <span>@snaps_com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="photobook" id="photobook">
+        <div class="photobook_track">
+          <div class="photobook_stage">
+            <div class="photobook_panel photobook1 is_active" data-photobook-panel="0">
+              <div class="inner">
+                <h2 class="tit">
+                  <span>built to</span>
+                  <span>hold our</span>
+                  <span class="accent">forever</span>
+                </h2>
+                <p class="subtitle">Hardcover Photobook</p>
+
+                <div class="thumbnail">
+                  <img src="assets/images/photobook_img1.png" alt="Hardcover Photobook" />
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content_right">
+                  <p class="desc">
+                    좋아하는 사진과 문구로 표지를 자유롭게 꾸며 세상에 단 하나뿐인 앨범을 만들어 보세요.<br />
+                    두껍고 견고한 하드커버로 제작되어 시간이<br />
+                    지나도 변함없는 품질을 유지합니다.
+                  </p>
+
+                  <dl class="spec_list">
+                    <div class="spec_row spec_size">
+                      <dt>size:</dt>
+                      <dd>8X8, 10X10, 12X12,<br />8X10,<br />A4</dd>
+                    </div>
+                    <div class="spec_row spec_cover">
+                      <dt>cover:</dt>
+                      <dd>무광 하드커버,<br />유광 하드커버</dd>
+                    </div>
+                    <div class="spec_row spec_inside">
+                      <dt>inside:</dt>
+                      <dd>무광지, 유광지,<br />스탠다드 레이플랫, 프리미엄 레이플랫,<br />시그니처 레이플랫</dd>
+                    </div>
+                  </dl>
+
+                  <div class="button_row">
+                    <a class="cta_button photobook_cta wishlist_button" href="#" aria-pressed="false">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>add to wishlist</span>
+                        <svg class="wish_icon" width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                          <path
+                            class="wish_icon_heart"
+                            d="M19.4578 2.59133C18.9691 2.08683 18.3889 1.68663 17.7503 1.41358C17.1117 1.14054 16.4272 1 15.7359 1C15.0446 1 14.3601 1.14054 13.7215 1.41358C13.0829 1.68663 12.5026 2.08683 12.0139 2.59133L10.9997 3.63785L9.98554 2.59133C8.99842 1.57276 7.6596 1.00053 6.26361 1.00053C4.86761 1.00053 3.52879 1.57276 2.54168 2.59133C1.55456 3.6099 1 4.99139 1 6.43187C1 7.87235 1.55456 9.25383 2.54168 10.2724L3.55588 11.3189L10.9997 19L18.4436 11.3189L19.4578 10.2724C19.9467 9.76814 20.3346 9.16942 20.5992 8.51045C20.8638 7.85148 21 7.14517 21 6.43187C21 5.71857 20.8638 5.01225 20.5992 4.35328C20.3346 3.69431 19.9467 3.09559 19.4578 2.59133Z"
+                            fill="none"
+                            stroke="#1A110E"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </span>
+                    </a>
+                    <a class="cta_button photobook_cta view_more_button" href="#">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>view more</span>
+                        <img src="assets/icons/arrow-right.svg" alt="" />
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="page_num">
+                <span class="current">01</span><span class="total">/03</span>
+              </p>
+            </div>
+
+            <div class="photobook_panel photobook2" data-photobook-panel="1">
+              <div class="inner">
+                <h2 class="tit">
+                  <span>just a</span>
+                  <span>casual snap</span>
+                  <span class="accent">log</span>
+                </h2>
+                <p class="subtitle">Softcover Photobook</p>
+
+                <div class="thumbnail">
+                  <img src="assets/images/photobook_img2.png" alt="Softcover Photobook" />
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content_right">
+                  <p class="desc">
+                    슬림하고 가벼운 소프트커버 포토북은<br />
+                    매일 간편하게 넘겨볼 수 있는<br />
+                    나만의 추억 앨범입니다.
+                  </p>
+
+                  <dl class="spec_list">
+                    <div class="spec_row spec_size">
+                      <dt>size:</dt>
+                      <dd>8X8,<br />A4</dd>
+                    </div>
+                    <div class="spec_row spec_inside">
+                      <dt>inside:</dt>
+                      <dd>무광지</dd>
+                    </div>
+                  </dl>
+
+                  <div class="button_row">
+                    <a class="cta_button photobook_cta wishlist_button" href="#" aria-pressed="false">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>add to wishlist</span>
+                        <svg class="wish_icon" width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                          <path
+                            class="wish_icon_heart"
+                            d="M19.4578 2.59133C18.9691 2.08683 18.3889 1.68663 17.7503 1.41358C17.1117 1.14054 16.4272 1 15.7359 1C15.0446 1 14.3601 1.14054 13.7215 1.41358C13.0829 1.68663 12.5026 2.08683 12.0139 2.59133L10.9997 3.63785L9.98554 2.59133C8.99842 1.57276 7.6596 1.00053 6.26361 1.00053C4.86761 1.00053 3.52879 1.57276 2.54168 2.59133C1.55456 3.6099 1 4.99139 1 6.43187C1 7.87235 1.55456 9.25383 2.54168 10.2724L3.55588 11.3189L10.9997 19L18.4436 11.3189L19.4578 10.2724C19.9467 9.76814 20.3346 9.16942 20.5992 8.51045C20.8638 7.85148 21 7.14517 21 6.43187C21 5.71857 20.8638 5.01225 20.5992 4.35328C20.3346 3.69431 19.9467 3.09559 19.4578 2.59133Z"
+                            fill="none"
+                            stroke="#1A110E"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </span>
+                    </a>
+                    <a class="cta_button photobook_cta view_more_button" href="#">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>view more</span>
+                        <img src="assets/icons/arrow-right.svg" alt="" />
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="page_num">
+                <span class="current">02</span><span class="total">/03</span>
+              </p>
+            </div>
+
+            <div class="photobook_panel photobook3" data-photobook-panel="2">
+              <div class="inner">
+                <h2 class="tit">
+                  <span>flat out</span>
+                  <span>beautiful</span>
+                  <span class="accent">scenery</span>
+                </h2>
+                <p class="subtitle">Standard Layflat Photobook</p>
+
+                <div class="thumbnail">
+                  <img src="assets/images/photobook_img3.png" alt="Standard Layflat Photobook" />
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="content_right">
+                  <p class="desc">
+                    스탠다드 레이플랫 포토북은 페이지가<br />
+                    완전히 평평하게 펼쳐지므로,<br />
+                    한 페이지를 가득 채운 사진도<br />
+                    접힘 자국 없이 감상할 수 있습니다.
+                  </p>
+
+                  <dl class="spec_list">
+                    <div class="spec_row spec_size">
+                      <dt>size:</dt>
+                      <dd>8X8, 10X10, 12X12<br />8X10, A4</dd>
+                    </div>
+                    <div class="spec_row spec_cover">
+                      <dt>cover:</dt>
+                      <dd>하드커버 무광, 하드커버 유광,<br />패브릭커버, 레더커버</dd>
+                    </div>
+                  </dl>
+
+                  <div class="button_row">
+                    <a class="cta_button photobook_cta wishlist_button" href="#" aria-pressed="false">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>add to wishlist</span>
+                        <svg class="wish_icon" width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                          <path
+                            class="wish_icon_heart"
+                            d="M19.4578 2.59133C18.9691 2.08683 18.3889 1.68663 17.7503 1.41358C17.1117 1.14054 16.4272 1 15.7359 1C15.0446 1 14.3601 1.14054 13.7215 1.41358C13.0829 1.68663 12.5026 2.08683 12.0139 2.59133L10.9997 3.63785L9.98554 2.59133C8.99842 1.57276 7.6596 1.00053 6.26361 1.00053C4.86761 1.00053 3.52879 1.57276 2.54168 2.59133C1.55456 3.6099 1 4.99139 1 6.43187C1 7.87235 1.55456 9.25383 2.54168 10.2724L3.55588 11.3189L10.9997 19L18.4436 11.3189L19.4578 10.2724C19.9467 9.76814 20.3346 9.16942 20.5992 8.51045C20.8638 7.85148 21 7.14517 21 6.43187C21 5.71857 20.8638 5.01225 20.5992 4.35328C20.3346 3.69431 19.9467 3.09559 19.4578 2.59133Z"
+                            fill="none"
+                            stroke="#1A110E"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </span>
+                    </a>
+                    <a class="cta_button photobook_cta view_more_button" href="#">
+                      <span class="cta_button_pattern"></span>
+                      <span class="cta_button_fill">
+                        <span>view more</span>
+                        <img src="assets/icons/arrow-right.svg" alt="" />
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="page_num">
+                <span class="current">03</span><span class="total">/03</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="photobook_trigger" data-photobook-trigger="0"></div>
+          <div class="photobook_trigger" data-photobook-trigger="1"></div>
+          <div class="photobook_trigger" data-photobook-trigger="2"></div>
+        </div>
+      </section>
+      <section class="txt" id="txt">
+        <p class="txt_headline">Precious Moments, Eternally Remembered</p>
+        <p class="txt_subheadline">소중한 순간을 영원히 기억되도록</p>
+      </section>
+      <section class="brand_story" id="brand_story">
+        <figure class="brand_story_image">
+          <img src="assets/images/photobook_img4.png" alt="Hardcover photobook" />
+          <figcaption>Hardcover photobook</figcaption>
+        </figure>
+
+        <div class="brand_story_content">
+          <div class="brand_story_text">
+            <h2>580만 고객이 선택한 20년의 기록</h2>
+            <p>
+              하나의 추억이 소중한 기록이 되기까지, 스냅스는 대한민국 1위 포토북 브랜드로서 자리를 지켜왔습니다.<br />
+              수많은 인화 테스트를 거친 프리미엄 수입지와 진품 인쇄 방식만을 고집하여, 10년이 지나도 변하지 않는 추억의 가치를 선사합니다.
+            </p>
+          </div>
+          <a class="cta_button brand_story_cta" href="#">
+            <span class="cta_button_pattern"></span>
+            <span class="cta_button_fill">Explore our STORY</span>
+          </a>
+        </div>
+      </section>
+      <section class="ai" id="ai">
+        <div class="swiper">
+          <ul class="swiper_wrapper">
+            <li class="swiper_slide ai1">
+              <div class="img_box">
+                <img src="assets/images/toystoy_photobook_img1.png" alt="Toy Story 5 Photobook" />
+              </div>
+              <div class="tit">
+                <div class="picks">
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                  <span>Get Your Picks</span>
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                </div>
+                <h3 class="ai_title">Toy Story 5<br />Photobook</h3>
+                <p class="ai_desc">
+                  여러분의 소중한 추억은 마치 고전<br />픽사 영화처럼 간직될 가치가 있으니까요.
+                </p>
+                <a class="cta_button ai_cta" href="#">
+                  <span class="cta_button_pattern"></span>
+                  <span class="cta_button_fill">shop now</span>
+                </a>
+                <div class="turn_button">
+                  <button type="button" class="turn_prev" aria-label="이전 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                  <button type="button" class="turn_next" aria-label="다음 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="swiper_slide ai2">
+              <div class="img_box">
+                <img src="assets/images/toystoy_photocard_img1.png" alt="Toy Story 5 Photo card" />
+              </div>
+              <div class="tit">
+                <div class="picks">
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                  <span>Get Your Picks</span>
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                </div>
+                <h3 class="ai_title">Toy Story 5<br />Photo card</h3>
+                <p class="ai_desc">
+                  가장 든든한 내 장난감 파트너들을 언제나 마음 가까이 소장해 보세요.
+                </p>
+                <a class="cta_button ai_cta" href="#">
+                  <span class="cta_button_pattern"></span>
+                  <span class="cta_button_fill">shop now</span>
+                </a>
+                <div class="turn_button">
+                  <button type="button" class="turn_prev" aria-label="이전 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                  <button type="button" class="turn_next" aria-label="다음 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="swiper_slide ai3">
+              <div class="img_box">
+                <img src="assets/images/toystoy_phototicket_img1.png" alt="Toy Story 5 Photo Ticket" />
+              </div>
+              <div class="tit">
+                <div class="picks">
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                  <span>Get Your Picks</span>
+                  <img class="loader" src="assets/icons/loader.svg" alt="" />
+                </div>
+                <h3 class="ai_title">Toy Story 5<br />Photo Ticket</h3>
+                <p class="ai_desc">
+                  가장 사랑하는 영화 속<br />이야기의 주인공이 되어보세요
+                </p>
+                <a class="cta_button ai_cta" href="#">
+                  <span class="cta_button_pattern"></span>
+                  <span class="cta_button_fill">shop now</span>
+                </a>
+                <div class="turn_button">
+                  <button type="button" class="turn_prev" aria-label="이전 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                  <button type="button" class="turn_next" aria-label="다음 슬라이드">
+                    <img src="assets/icons/turn.svg" alt="" />
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="cup_tumbler" id="cup_tumbler">
+        <div class="cup_tumbler_marquee">
+          <h2 class="cup_tumbler_tit sr_only">Cups and Tumbler</h2>
+          <div class="cup_tumbler_ticker" aria-hidden="true">
+            <div class="cup_tumbler_ticker_track">
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+              <span class="cup_tumbler_tit_item">Cups and Tumbler</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cup_tumbler_card ring_tumbler">
+          <p class="ring_tumbler_emphasis i18n_en">Transform</p>
+          <p class="ring_tumbler_your i18n_en">your</p>
+          <p class="ring_tumbler_line2 i18n_en">everyday tumbler with just one ring.</p>
+          <p class="i18n_ko ring_tumbler_ko" lang="ko">
+            <span class="cup_tumbler_underline">링 하나로</span><br />
+            나만의 텀블러를<br />
+            완성해보세요.
+          </p>
+          <div class="ring_tumbler_img">
+            <img src="assets/images/tumbler_img1.png" alt="Ring Tumbler" />
+          </div>
+        </div>
+
+        <div class="cup_tumbler_card glass">
+          <p class="glass_desc i18n_en">Translucent glass mug<br />that allows the drink to be</p>
+          <p class="glass_visible i18n_en"><span class="cup_tumbler_underline">visible</span></p>
+          <p class="i18n_ko glass_ko" lang="ko">
+            음료가 그대로<br />
+            <span class="cup_tumbler_underline">비치는</span> 반투명 유리 머그컵
+          </p>
+          <div class="glass_img">
+            <img src="assets/images/tumbler_img2.png" alt="Glass Mug" />
+          </div>
+        </div>
+
+        <div class="cup_tumbler_card sensory">
+          <h3 class="sensory_tit i18n_en">Personalized sensory details that you can control effortlessly</h3>
+          <p class="i18n_ko sensory_ko" lang="ko">
+            감각적인 디테일을<br />
+            나만의 방식으로<br />
+            편안하게 즐겨보세요
+          </p>
+        </div>
+
+        <div class="cup_tumbler_card stack_glass">
+          <h3 class="stack_glass_tit i18n_en">New<br />Stack Glass</h3>
+          <p class="stack_glass_desc i18n_en">
+            It comes in two sizes, S 330ml and L 440ml, so you can choose the one that suits your beverage and usage preferences.
+          </p>
+          <div class="i18n_ko stack_glass_ko" lang="ko">
+            <p class="stack_glass_ko_tit">새로운<br />스택 글라스</p>
+            <p class="stack_glass_ko_desc">S 330ml, L 440ml 두 가지 사이즈로 만나보세요.<br />취향과 음료에 맞게 골라 쓸 수 있어요.</p>
+          </div>
+          <div class="stack_glass_img stack_glass_img3">
+            <img src="assets/images/tumbler_img3_3.png" alt="" />
+          </div>
+          <div class="stack_glass_img stack_glass_img2">
+            <img src="assets/images/tumbler_img3_2.png" alt="" />
+          </div>
+          <div class="stack_glass_img stack_glass_img1">
+            <img src="assets/images/tumbler_img3_1.png" alt="Stack Glass" />
+          </div>
+        </div>
+
+        <div class="cup_tumbler_card eco_tumbler">
+          <h3 class="eco_tit i18n_en">Eco Tumbler</h3>
+          <p class="eco_desc eco_desc_line1 i18n_en">It offers added practicality with a convenient</p>
+          <p class="eco_desc eco_desc_line2 i18n_en">drinking cap and a</p>
+          <p class="eco_leak i18n_en"><span class="cup_tumbler_underline">leak- proof</span></p>
+          <p class="eco_desc eco_desc_line3 i18n_en">silicone stopper.</p>
+          <div class="i18n_ko eco_tumbler_ko" lang="ko">
+            <p class="eco_tumbler_ko_tit">에코 텀블러</p>
+            <p class="eco_tumbler_ko_desc">편리한 음용 캡과 <span class="cup_tumbler_underline">새지 않는</span> 실리콘 마개로<br />실용성을 더했어요.</p>
+          </div>
+          <div class="eco_img eco_img3">
+            <img src="assets/images/tumbler_img4_3.png" alt="" />
+          </div>
+          <div class="eco_img eco_img2">
+            <img src="assets/images/tumbler_img4_2.png" alt="" />
+          </div>
+          <div class="eco_img eco_img1">
+            <img src="assets/images/tumbler_img4_1.png" alt="Eco Tumbler" />
+          </div>
+        </div>
+      </section>
+      <section class="reviews" id="reviews">
+        <div class="reviews_head">
+          <h2 class="reviews_tit">Our moments with Snaps</h2>
+          <p class="reviews_desc">먼저 스냅스를 다녀간 고객들의 솔직한 포토 리뷰를 둘러보고, 나만의 이야기를 완성해 보세요.</p>
+        </div>
+        <ul class="reviews_grid">
+          <li class="reviews_item reviews_item1"><img src="assets/images/reviews_img1.png" alt="스냅스 고객 리뷰 사진 1" /></li>
+          <li class="reviews_item reviews_item2"><img src="assets/images/reviews_img2.png" alt="스냅스 고객 리뷰 사진 2" /></li>
+          <li class="reviews_item reviews_item3"><img src="assets/images/reviews_img3.png" alt="스냅스 고객 리뷰 사진 3" /></li>
+          <li class="reviews_item reviews_item4"><img src="assets/images/reviews_img4.png" alt="스냅스 고객 리뷰 사진 4" /></li>
+          <li class="reviews_item reviews_item5"><img src="assets/images/reviews_img5.png" alt="스냅스 고객 리뷰 사진 5" /></li>
+          <li class="reviews_item reviews_item6"><img src="assets/images/reviews_img6.png" alt="스냅스 고객 리뷰 사진 6" /></li>
+          <li class="reviews_item reviews_item7"><img src="assets/images/reviews_img7.png" alt="스냅스 고객 리뷰 사진 7" /></li>
+          <li class="reviews_item reviews_item8"><img src="assets/images/reviews_img8.png" alt="스냅스 고객 리뷰 사진 8" /></li>
+          <li class="reviews_item reviews_item9"><img src="assets/images/reviews_img9.png" alt="스냅스 고객 리뷰 사진 9" /></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer_content">
+        <img class="footer_logo" src="assets/icons/logo2.svg" alt="Snaps" />
+        <div class="footer_nav_bg"></div>
+        <nav class="footer_nav" aria-label="footer">
+          <a class="footer_nav_link footer_nav_link_upper" href="#">Service Introduction</a>
+          <a class="footer_nav_link footer_nav_link_upper" href="#">Affiliate Program</a>
+          <a class="footer_nav_link" href="#">SNAPS TIP</a>
+          <a class="footer_nav_link footer_nav_link_upper" href="#">Snaps Story</a>
+          <a class="footer_social" href="#">
+            <img src="assets/icons/twitter.svg" alt="Twitter" />
+          </a>
+          <a class="footer_social" href="#">
+            <img src="assets/icons/instagram.svg" alt="Instagram" />
+          </a>
+          <a class="footer_social" href="#">
+            <img src="assets/icons/facebook.svg" alt="Facebook" />
+          </a>
+        </nav>
+      </div>
+      <img class="footer_hat" src="assets/icons/hat.svg" alt="" aria-hidden="true" />
+      <img class="footer_cloud_left" src="assets/images/footer_cloud_left.png" alt="" aria-hidden="true" />
+      <img class="footer_cloud_right" src="assets/images/footer_cloud_right.png" alt="" aria-hidden="true" />
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
