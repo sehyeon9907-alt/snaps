@@ -767,7 +767,9 @@
 
     <footer class="footer">
       <div class="footer_content">
-        <img class="footer_logo" src="assets/icons/logo2.svg" alt="Snaps" />
+        <button type="button" class="footer_logo_button" aria-label="Snaps">
+          <img class="footer_logo" src="assets/icons/logo2.svg" alt="Snaps" />
+        </button>
         <div class="footer_nav_bg"></div>
         <nav class="footer_nav" aria-label="footer">
           <a class="footer_nav_link footer_nav_link_upper" href="#">Service Introduction</a>
@@ -785,10 +787,18 @@
           </a>
         </nav>
       </div>
-      <img class="footer_hat" src="assets/icons/hat.svg" alt="" aria-hidden="true" />
-      <img class="footer_cloud_left" src="assets/images/footer_cloud_left.png" alt="" aria-hidden="true" />
-      <img class="footer_cloud_right" src="assets/images/footer_cloud_right.png" alt="" aria-hidden="true" />
+      <button type="button" class="footer_hat_button" aria-label="Snaps hat">
+        <img class="footer_hat" src="assets/icons/hat.svg" alt="" aria-hidden="true" />
+      </button>
+      <button type="button" class="footer_cloud_left_button" aria-label="cloud">
+        <img class="footer_cloud_left" src="assets/images/footer_cloud_left.png" alt="" aria-hidden="true" />
+      </button>
+      <button type="button" class="footer_cloud_right_button" aria-label="cloud">
+        <img class="footer_cloud_right" src="assets/images/footer_cloud_right.png" alt="" aria-hidden="true" />
+      </button>
     </footer>
+
+    <div class="floating_items" aria-hidden="true"></div>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/script.js"></script>

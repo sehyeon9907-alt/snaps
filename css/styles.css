@@ -1685,7 +1685,7 @@
 
 .glass_ko {
   left: 22px;
-  top: 317px;
+  top: 312px;
   width: 412px;
   font-weight: 500;
   font-size: 22px;
@@ -1707,29 +1707,29 @@
   text-align: center;
   padding: 0 40px;
   font-family: "Pretendard Variable", "Pretendard", sans-serif;
-  font-weight: 700;
+  font-weight: 800;
   font-size: 46px;
   line-height: 1.25;
 }
 
 .stack_glass_ko {
   left: 568px;
-  top: 64px;
-  width: 340px;
+  top: 20px;
+  width: 337px;
 }
 
 .stack_glass_ko_tit {
-  margin: 0;
+  margin-top: 40px;
   font-family: "Pretendard Variable", "Pretendard", sans-serif;
-  font-weight: 700;
-  font-size: 42px;
-  line-height: 1.2;
+  font-weight: 800;
+  font-size: 52px;
+  line-height: 1.25;
   white-space: nowrap;
   color: var(--color-font-main1);
 }
 
 .stack_glass_ko_desc {
-  margin: 90px 0 0;
+  margin: 20px 0 0;
   font-weight: 300;
   font-size: 24px;
   line-height: 1.4;
@@ -1737,22 +1737,22 @@
 }
 
 .eco_tumbler_ko {
-  left: 27px;
-  top: 136px;
-  width: 460px;
+  left: 36px;
+  top: 146px;
+  width: 450px;
 }
 
 .eco_tumbler_ko_tit {
   margin: 0;
   font-family: "Pretendard Variable", "Pretendard", sans-serif;
-  font-weight: 700;
+  font-weight: 800;
   font-size: 56px;
   line-height: 1;
   color: var(--color-font-main1);
 }
 
 .eco_tumbler_ko_desc {
-  margin: 130px 0 0;
+  margin: 95px 0 0;
   font-weight: 300;
   font-size: 24px;
   line-height: 1.4;
@@ -1913,12 +1913,27 @@
   height: 957px;
 }
 
-.footer_logo {
+.footer_logo_button {
   position: absolute;
   left: 581px;
   top: 118px;
   width: 781px;
   height: 404px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.footer_logo_button:focus-visible {
+  outline: 2px solid var(--color-font-main1);
+  outline-offset: 4px;
+}
+
+.footer_logo {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .footer_nav_bg {
@@ -1973,26 +1988,96 @@
   height: 49px;
 }
 
-.footer_hat {
+.footer_hat_button {
   position: absolute;
   left: 627px;
   top: 234px;
   width: 667px;
   height: 223px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
 }
 
-.footer_cloud_left {
+.footer_hat_button:focus-visible {
+  outline: 2px solid var(--color-font-main1);
+  outline-offset: 4px;
+}
+
+.footer_hat {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.footer_cloud_left_button,
+.footer_cloud_right_button {
   position: absolute;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.footer_cloud_left_button:focus-visible,
+.footer_cloud_right_button:focus-visible {
+  outline: 2px solid var(--color-font-main1);
+  outline-offset: 4px;
+}
+
+.footer_cloud_left_button {
   left: 54px;
   top: 79px;
   width: 555px;
   height: 309px;
 }
 
-.footer_cloud_right {
-  position: absolute;
+.footer_cloud_right_button {
   left: 1480px;
   top: 326px;
   width: 393px;
   height: 220px;
+}
+
+.footer_cloud_left,
+.footer_cloud_right {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* floating_items: decorative items drifting across the viewport while scrolling */
+.floating_items {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 60;
+}
+
+.floating_item {
+  position: absolute;
+  left: 0;
+  width: 564px;
+}
+
+.floating_item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.18));
+}
+
+/* footer_cloud_burst: cloud items that pop out and fade when the logo/hat is clicked */
+.footer_cloud_burst_item {
+  position: absolute;
+  height: 100px;
+  pointer-events: none;
+}
+
+.footer_cloud_burst_item img {
+  display: block;
+  height: 100px;
+  width: auto;
 }
